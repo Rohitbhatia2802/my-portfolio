@@ -13,7 +13,7 @@ portfolio/
 └── README.md      ← this file
 ```
 
-🌐 Live Portfolio: https://my-portfolio-rohit.vercel.app
+🌐 Live Portfolio: https://my-portfolio-gamma-one-28.vercel.app/
 
 ---
 
